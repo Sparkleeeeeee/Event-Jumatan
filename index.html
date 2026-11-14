@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Jumatan</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="wrap">
+
+  
+
+  
+  <section id="layarTanya" class="layar">
+    <div class="kartu kartu-tanya">
+      <span class="foto"><img data-foto="keputusan" alt="Foto keputusan"></span>
+      <span class="cap">GA JUMATAN?</span>
+    </div>
+    <p class="tanya">Pilih jawabanmu:</p>
+    <div class="pilihan">
+      <button class="btn btn-yes" data-jalur="yes">YES</button>
+      <button class="btn btn-no"  data-jalur="no">NO</button>
+    </div>
+  </section>
+
+  
+  <section id="layarAlur" class="layar" hidden>
+    <div class="atas">
+      <span id="badge" class="badge"></span>
+      <button id="kembali" class="btn btn-kecil">← Ganti jawaban</button>
+    </div>
+    <div id="jalur" class="jalur"></div>
+    <p id="status" class="status" aria-live="polite"></p>
+  </section>
+
+</main>
+
+
+<div id="modalGame" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="gJudul">
+  <div class="game">
+    <h2 id="gJudul">MINIGAME: MALING KOTAK AMAL</h2>
+    <p id="gInfo" class="g-info"></p>
+    <div class="meter"><div id="gBar"></div></div>
+    <div class="arena" id="arena">
+      <button id="gKotak" class="kotak" aria-label="Kotak amal">
+        <span>💰</span><small>KOTAK AMAL</small>
+      </button>
+    </div>
+    <p id="gPesan" class="g-pesan" aria-live="assertive"></p>
+  </div>
+</div>
+
+
+<div id="modalTangkep" class="modal" hidden role="dialog" aria-modal="true" aria-label="Hasil minigame">
+  <div class="game popup">
+    <h2>HASIL: GAGAL 100%</h2>
+    <img id="imgTangkep" class="popup-img" src="gambar/ketangkep.png" alt="Berita ketangkep">
+    <button id="tutupTangkep" class="btn btn-yes">Lanjut</button>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
